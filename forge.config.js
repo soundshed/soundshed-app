@@ -18,9 +18,9 @@ module.exports = {
     packagerConfig: { 
       name:"Soundshed",
       appBundleId:"com.soundshed.tones",
-      // packager swaps the extension per platform and takes the first file that exists:
-      // favicon.ico on Windows, icon.icns on macOS
-      icon: ["images/icon/favicon.ico", "images/icon/icon.icns"],
+      // no extension: packager adds the one each platform needs,
+      // icon.ico on Windows and icon.icns on macOS (Windows rejects a list of paths)
+      icon: "images/icon/icon",
       usageDescription: {
         Microphone:
           'Microphone access may be required for some functionality such as tuner or guitar jam.',
