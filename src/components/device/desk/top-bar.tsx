@@ -30,6 +30,9 @@ interface TopBarProps {
   onBrowseTones: () => void;
   tunerOpen: boolean;
   onToggleTuner: () => void;
+  /** The experimental amp mixer drawer */
+  mixerOpen: boolean;
+  onToggleMixer: () => void;
   helpOpen: boolean;
   onToggleHelp: () => void;
   helpPopover?: React.ReactNode;
@@ -166,6 +169,16 @@ const TopBar = (props: TopBarProps) => {
           title="Show the tuner"
         >
           Tuner
+        </button>
+        <button
+          type="button"
+          className={`amp-desk-action ${props.mixerOpen ? "is-active" : ""}`}
+          aria-expanded={props.mixerOpen}
+          aria-controls="amp-desk-mixer"
+          onClick={props.onToggleMixer}
+          title="Amp mixer diagnostics: Guitar and Music volume (experimental)"
+        >
+          Mixer
         </button>
         <div className="amp-desk-anchor">
           <button
