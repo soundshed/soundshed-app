@@ -32,9 +32,9 @@
   "author": "Webprofusion",
   "license": "MIT",
   "devDependencies": {
-    "@electron-forge/cli": "^8.0.1",
-    "@electron-forge/maker-squirrel": "^8.0.1",
-    "@electron-forge/maker-zip": "^8.0.1",
+    "@electron-forge/cli": "^8.1.2",
+    "@electron-forge/maker-squirrel": "^8.1.2",
+    "@electron-forge/maker-zip": "^8.1.2",
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@fortawesome/react-fontawesome": "^3.5.0",
